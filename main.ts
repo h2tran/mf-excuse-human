@@ -5,4 +5,5 @@ const ENTRY = "Sorry I missed the deadline — I was waiting for you to approve 
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "out";
 mkdirSync(outDir, { recursive: true });
+// Write the entry exactly as-is, no trailing newline.
 writeFileSync(join(outDir, "entry.txt"), ENTRY, "utf8");
